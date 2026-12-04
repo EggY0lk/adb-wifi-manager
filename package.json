@@ -1,0 +1,13 @@
+{
+  "name": "adb-wifi-manager",
+  "version": "1.0.0",
+  "description": "Lightweight local web app for ADB wireless debugging and Wi-Fi BSSID force-connect (Termux)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "express": "^4.19.2"
+  }
+}
