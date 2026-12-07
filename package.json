@@ -1,11 +1,14 @@
 {
   "name": "adb-wifi-manager",
   "version": "1.0.0",
-  "description": "Lightweight local web app for ADB wireless debugging and Wi-Fi BSSID force-connect (Termux)",
+  "description": "Local web app to control Android over ADB and force-connect to a specific Wi-Fi BSSID",
   "main": "index.js",
+  "private": true,
   "scripts": {
     "start": "node index.js"
   },
+  "keywords": ["adb", "android", "wifi", "bssid", "wireless-debugging"],
+  "license": "MIT",
   "dependencies": {
     "adm-zip": "^0.6.1",
     "express": "^4.19.2"
