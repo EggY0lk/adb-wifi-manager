@@ -1,4 +1,9 @@
-# ADB Wi-Fi Manager
+# adb-wifi-manager
+
+![Node.js](https://img.shields.io/badge/node.js-339933?style=flat-square&labelColor=1a1b26&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/express-000000?style=flat-square&labelColor=1a1b26&logo=express&logoColor=white)
+![ADB](https://img.shields.io/badge/adb-4285F4?style=flat-square&labelColor=1a1b26&logo=android&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-7aa2f7?style=flat-square&labelColor=1a1b26)
 
 A small local web app for controlling an Android phone over ADB (USB or Wireless Debugging) from your laptop. It can list devices, help with wireless pairing/connection, scan nearby Wi-Fi nodes, and force-connect the phone to a specific BSSID.
 
@@ -17,7 +22,7 @@ Runs locally on `127.0.0.1:3000` with a dark, mobile-friendly single-page UI.
 - **Live console** — shows the exact commands run and their stdout/stderr (password masked as `***`).
 - **Auto adb** — if `adb` is not on PATH, the server downloads Android Platform-Tools into `./bin` on first run (one-time internet). You can also set `ADB_PATH`.
 
-## Prerequisites
+## Requirements
 
 - Node.js 18+ (for the local server)
 - An Android phone with USB Debugging / Wireless Debugging enabled
@@ -26,7 +31,7 @@ Runs locally on `127.0.0.1:3000` with a dark, mobile-friendly single-page UI.
 ## Quick start
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/EggY0lk/adb-wifi-manager
 cd adb-wifi-manager
 npm install
 npm start
@@ -82,11 +87,16 @@ node index.js
 ## Security
 
 - Passwords are masked in the UI log. They are sent only to your local server and passed to `adb` on the same machine.
+- Binds to `127.0.0.1` only, no authentication, input validation via argument-array spawn (no shell interpolation).
 - Do not expose this server beyond localhost.
+
+## Screenshots
+
+<!-- TODO: Add screenshots of main UI with device picker, Wi-Fi scan results grouped by SSID, BSSID connect form, live console -->
 
 ## Project structure
 
-```
+```text
 .
 ├── index.js          # Express server + adb command endpoints
 ├── public/
